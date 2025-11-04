@@ -1,36 +1,23 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+**Web Presensi Moklet** - Muhammad Tristan Haziq, XI RPL 5
 
-## Getting Started
+**Login Page**
+<img width="1875" height="958" alt="image" src="https://github.com/user-attachments/assets/6ecd6d89-bf1d-4cd4-a578-3c4568654e5a" />
 
-First, run the development server:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**Verification Page**
+<img width="1875" height="958" alt="image" src="https://github.com/user-attachments/assets/b78f26a0-91ae-4176-a848-cf41bfdecde5" />
+Note: Verifikasi 2 langkah dengan memasukkan token yang sudah di-generate.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
+**Dashboard Page**
+<img width="1875" height="958" alt="image" src="https://github.com/user-attachments/assets/36eff7ef-5b75-4573-a124-bb8082f6a9a7" />
+<img width="1875" height="958" alt="image" src="https://github.com/user-attachments/assets/cc6fd679-ef47-43e8-8efe-9f836c8969e0" />
+Note: Memuat beberapa fitur utama dalam web ini. Seperti tombol presensi, ringkasan singkat mengenai kehadiran pengguna di bulan ini, dll.
 
-To learn more about Next.js, take a look at the following resources:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Attendance History Page**
+<img width="1875" height="958" alt="image" src="https://github.com/user-attachments/assets/27487b12-8d79-40d2-8f37-03e8eda5142b" />
+Note: Berisi riwayat kehadiran pengguna di bulan ini, detail dengan informasi seperti tanggal, status kehadiran (hadir/izin), dan catatan/deskripsi dari kehadiran.
